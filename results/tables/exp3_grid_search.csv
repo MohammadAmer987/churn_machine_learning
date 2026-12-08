@@ -1,0 +1,8 @@
+model,n_configs,best_val_auc,best_val_std,train_auc_at_best,best_params
+KNN (scratch),24,0.8377,0.0103,0.8453,"{""metric"": ""euclidean"", ""n_neighbors"": 101, ""weights"": ""uniform""}"
+KNN (sklearn),24,0.8377,0.0103,0.8453,"{""metric"": ""euclidean"", ""n_neighbors"": 101, ""weights"": ""uniform""}"
+Naive Bayes,7,0.8294,0.0103,0.8297,"{""var_smoothing"": 1.0}"
+Decision Tree,70,0.8329,0.0103,0.8525,"{""criterion"": ""gini"", ""max_depth"": 6, ""min_samples_leaf"": 100}"
+Random Forest,32,0.8485,0.01,0.8792,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 20, ""n_estimators"": 300}"
+Logistic Regression,14,0.8463,0.0128,0.8499,"{""C"": 10, ""l1_ratio"": 0.0, ""solver"": ""saga""}"
+SVM (RBF),16,0.8381,0.0122,0.8399,"{""C"": 0.1, ""gamma"": 0.003}"

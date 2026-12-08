@@ -1,0 +1,13 @@
+model,scaled,roc_auc,f1,recall,accuracy
+KNN (scratch),False,0.7457,0.5017,0.4441,0.7662
+KNN (scratch),True,0.7814,0.5378,0.5224,0.7618
+KNN (sklearn),False,0.7451,0.4998,0.4428,0.7652
+KNN (sklearn),True,0.7816,0.5387,0.5244,0.7618
+SVM (RBF),False,0.7909,0.0,0.0,0.7346
+SVM (RBF),True,0.7978,0.5773,0.5017,0.8051
+Logistic Regression,False,0.8462,0.593,0.5452,0.8019
+Logistic Regression,True,0.8461,0.5921,0.5431,0.8019
+Decision Tree,False,0.6543,0.4922,0.4957,0.7286
+Decision Tree,True,0.654,0.4917,0.4943,0.7288
+Naive Bayes,False,0.8214,0.5973,0.8482,0.6965
+Naive Bayes,True,0.8212,0.5974,0.8482,0.6967

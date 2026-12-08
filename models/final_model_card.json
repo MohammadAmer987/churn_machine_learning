@@ -1,0 +1,11 @@
+{
+  "model": "Random Forest",
+  "threshold": 0.18453017344253325,
+  "params": {
+    "max_depth": 10,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20,
+    "n_estimators": 300
+  },
+  "brier_test": 0.13582516549296236
+}

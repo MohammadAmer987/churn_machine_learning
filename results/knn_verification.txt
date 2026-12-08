@@ -1,18 +1,18 @@
  k  weights    metric  max|dist diff|  same neighbour set %  max|proba diff|  prediction agreement %  scratch time s  sklearn time s
- 1  uniform euclidean    1.065212e-12             99.787083         1.000000               99.929028           0.066           0.023
- 1  uniform manhattan    8.881784e-16             99.716111         1.000000               99.858055           1.405           0.066
- 1 distance euclidean    1.065212e-12             99.787083         1.000000               99.929028           0.056           0.018
- 1 distance manhattan    8.881784e-16             99.716111         1.000000               99.858055           1.507           0.076
- 5  uniform euclidean    1.065212e-12             99.219304         0.200000               99.929028           0.068           0.020
- 5  uniform manhattan    1.776357e-15             99.716111         0.200000               99.929028           1.268           0.054
- 5 distance euclidean    1.065212e-12             99.219304         0.199998               99.858055           0.056           0.016
- 5 distance manhattan    1.776357e-15             99.716111         0.162727              100.000000           1.548           0.064
-15  uniform euclidean    1.065212e-12             99.290277         0.066667               99.858055           0.065           0.021
-15  uniform manhattan    1.776357e-15             99.219304         0.066667               99.929028           1.506           0.080
-15 distance euclidean    1.065212e-12             99.290277         0.066660              100.000000           0.077           0.023
-15 distance manhattan    1.776357e-15             99.219304         0.057766              100.000000           1.635           0.060
-51  uniform euclidean    1.065212e-12             99.006388         0.019608              100.000000           0.059           0.028
-51  uniform manhattan    1.776357e-15             99.645138         0.019608              100.000000           1.467           0.064
-51 distance euclidean    1.065212e-12             99.006388         0.016876              100.000000           0.058           0.035
-51 distance manhattan    1.776357e-15             99.645138         0.017269              100.000000           1.458           0.072
+ 1  uniform euclidean    1.065212e-12             99.787083         1.000000               99.929028           0.088           0.034
+ 1  uniform manhattan    8.881784e-16             99.716111         1.000000               99.858055           1.154           0.131
+ 1 distance euclidean    1.065212e-12             99.787083         1.000000               99.929028           0.076           0.021
+ 1 distance manhattan    8.881784e-16             99.716111         1.000000               99.858055           1.190           0.109
+ 5  uniform euclidean    1.065212e-12             99.219304         0.200000               99.929028           0.072           0.015
+ 5  uniform manhattan    1.776357e-15             99.716111         0.200000               99.929028           1.242           0.056
+ 5 distance euclidean    1.065212e-12             99.219304         0.199998               99.858055           0.078           0.022
+ 5 distance manhattan    1.776357e-15             99.716111         0.162727              100.000000           1.215           0.090
+15  uniform euclidean    1.065212e-12             99.290277         0.066667               99.858055           0.075           0.025
+15  uniform manhattan    1.776357e-15             99.219304         0.066667               99.929028           1.145           0.079
+15 distance euclidean    1.065212e-12             99.290277         0.066660              100.000000           0.054           0.017
+15 distance manhattan    1.776357e-15             99.219304         0.057766              100.000000           0.902           0.060
+51  uniform euclidean    1.065212e-12             99.006388         0.019608              100.000000           0.058           0.028
+51  uniform manhattan    1.776357e-15             99.645138         0.019608              100.000000           0.868           0.100
+51 distance euclidean    1.065212e-12             99.006388         0.016876              100.000000           0.055           0.027
+51 distance manhattan    1.776357e-15             99.645138         0.017269              100.000000           0.984           0.117
 k=5 euclidean: 11 of 1409 queries have a different neighbour set; 11 of them are exact distance ties at the k-th position.

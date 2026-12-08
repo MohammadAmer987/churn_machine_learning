@@ -1,0 +1,46 @@
+,mutual_info
+Contract_Month-to-month,0.0883
+tenure,0.0685
+Contract_Two year,0.0628
+TechSupport_No,0.0611
+OnlineSecurity_No,0.0541
+InternetService_Fiber optic,0.0537
+MonthlyCharges,0.0467
+PaymentMethod_Electronic check,0.0433
+InternetService_No,0.0408
+StreamingTV_No internet service,0.0388
+TotalCharges,0.0387
+TechSupport_No internet service,0.0357
+OnlineSecurity_No internet service,0.0345
+OnlineBackup_No internet service,0.0333
+OnlineBackup_No,0.0331
+Contract_One year,0.0317
+StreamingMovies_No internet service,0.03
+DeviceProtection_No,0.0295
+DeviceProtection_No internet service,0.0264
+TechSupport_Yes,0.0239
+Dependents_No,0.0204
+PaperlessBilling_No,0.0193
+PaperlessBilling_Yes,0.0191
+PaymentMethod_Bank transfer (automatic),0.0187
+OnlineSecurity_Yes,0.0174
+PaymentMethod_Credit card (automatic),0.0142
+Partner_Yes,0.0135
+SeniorCitizen,0.0117
+StreamingTV_Yes,0.0114
+StreamingTV_No,0.0085
+PaymentMethod_Mailed check,0.0081
+Partner_No,0.0071
+OnlineBackup_Yes,0.007
+InternetService_DSL,0.0066
+StreamingMovies_No,0.0066
+MultipleLines_No phone service,0.0051
+Dependents_Yes,0.0048
+MultipleLines_Yes,0.0024
+DeviceProtection_Yes,0.0003
+MultipleLines_No,0.0
+gender_Male,0.0
+gender_Female,0.0
+PhoneService_Yes,0.0
+PhoneService_No,0.0
+StreamingMovies_Yes,0.0

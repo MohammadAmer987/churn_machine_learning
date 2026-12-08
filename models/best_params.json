@@ -1,0 +1,35 @@
+{
+  "KNN (scratch)": {
+    "metric": "euclidean",
+    "n_neighbors": 101,
+    "weights": "uniform"
+  },
+  "KNN (sklearn)": {
+    "metric": "euclidean",
+    "n_neighbors": 101,
+    "weights": "uniform"
+  },
+  "Naive Bayes": {
+    "var_smoothing": 1.0
+  },
+  "Decision Tree": {
+    "criterion": "gini",
+    "max_depth": 6,
+    "min_samples_leaf": 100
+  },
+  "Random Forest": {
+    "max_depth": 10,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20,
+    "n_estimators": 300
+  },
+  "Logistic Regression": {
+    "C": 10,
+    "l1_ratio": 0.0,
+    "solver": "saga"
+  },
+  "SVM (RBF)": {
+    "C": 0.1,
+    "gamma": 0.003
+  }
+}
