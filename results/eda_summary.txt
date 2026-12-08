@@ -1,0 +1,37 @@
+Rows: 7043, columns: 21 (1 ID, 19 input features, 1 target)
+Blank TotalCharges strings: 11
+Tenure of those rows: [np.int64(0)]
+Other NaNs: 0
+Duplicate customerIDs: 0
+Identical feature+label rows (different customers): 22  -> kept (distinct customers)
+Class balance: {'No': 5174, 'Yes': 1869}  churn rate = 0.265
+IQR outliers in tenure: 0  (range 0 .. 72)
+IQR outliers in MonthlyCharges: 0  (range 18.25 .. 118.75)
+IQR outliers in TotalCharges: 0  (range 18.8 .. 8684.8)
+corr(TotalCharges, tenure*MonthlyCharges) = 1.000 -> TotalCharges is (almost) derived from two other features: redundant, not leakage
+Numeric correlations:
+                tenure  MonthlyCharges  TotalCharges
+tenure           1.000           0.247         0.826
+MonthlyCharges   0.247           1.000         0.651
+TotalCharges     0.826           0.651         1.000
+Single-feature AUC (in-sample, for leakage screening only):
+tenure              0.740
+Contract            0.739
+OnlineSecurity      0.705
+TechSupport         0.703
+InternetService     0.695
+OnlineBackup        0.678
+PaymentMethod       0.671
+DeviceProtection    0.671
+TotalCharges        0.650
+StreamingMovies     0.621
+MonthlyCharges      0.621
+StreamingTV         0.620
+PaperlessBilling    0.607
+Dependents          0.585
+Partner             0.585
+SeniorCitizen       0.563
+MultipleLines       0.523
+gender              0.505
+PhoneService        0.504
+Train: 5634 rows, churn rate 0.265 | Test: 1409 rows, churn rate 0.265
