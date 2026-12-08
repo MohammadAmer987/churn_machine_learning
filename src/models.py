@@ -43,7 +43,7 @@ def base_models():
         "Decision Tree": DecisionTreeClassifier(random_state=RS),
         "Random Forest": RandomForestClassifier(n_estimators=300, random_state=RS, n_jobs=-1),
         "Logistic Regression": LogisticRegression(max_iter=2000, random_state=RS),
-        "SVM (RBF)": SVC(kernel="rbf", probability=True, random_state=RS),
+        "SVM (RBF)": SVC(kernel="rbf", random_state=RS),   # scores = decision_function
     }
 
 
@@ -86,7 +86,10 @@ def metric_row(y_true, score, threshold=0.5):
 
 def best_threshold(y_true, score, grid=None):
     """Threshold that minimises expected cost on VALIDATION scores."""
-    grid = np.linspace(0.01, 0.99, 99) if grid is None else grid
+    if grid is None:
+        # works for probabilities AND for SVM decision values: candidate
+        # thresholds are quantiles of the validation scores themselves
+        grid = np.unique(np.quantile(score, np.linspace(0, 1, 401)))
     costs = [expected_cost(y_true, (score >= t).astype(int)) for t in grid]
     i = int(np.argmin(costs))
     return float(grid[i]), float(costs[i]), np.array(costs), grid

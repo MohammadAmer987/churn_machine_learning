@@ -3,7 +3,14 @@
 Every script imports from here so that one change (e.g. the cost of a
 false negative) propagates through the whole project.
 """
+import warnings
 from pathlib import Path
+
+from sklearn.exceptions import UndefinedMetricWarning
+
+# The majority-class baseline never predicts churn, so precision is 0/0.
+# sklearn warns every fold; we already report it as 0, so silence it.
+warnings.filterwarnings("ignore", category=UndefinedMetricWarning)
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data" / "Telco-Customer-Churn.csv"

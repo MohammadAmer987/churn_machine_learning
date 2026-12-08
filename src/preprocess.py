@@ -17,7 +17,7 @@ def make_preprocessor(scale: bool = True) -> ColumnTransformer:
     if scale:
         num_steps.append(("scale", StandardScaler()))
     else:
-        num_steps.append(("identity", FunctionTransformer()))
+        num_steps.append(("identity", FunctionTransformer(feature_names_out="one-to-one")))
 
     numeric = Pipeline(num_steps)
     binary = Pipeline([("impute", SimpleImputer(strategy="most_frequent"))])
